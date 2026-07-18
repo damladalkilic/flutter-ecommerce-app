@@ -23,26 +23,28 @@ A Flutter-based e-commerce application that allows users to browse products, vie
 
 ## Project Structure
 
+```text
 lib/
 │
 ├── components/
-│ ├── product_card.dart
-│ └── mini_product_card.dart
+│   ├── product_card.dart
+│   └── mini_product_card.dart
 │
 ├── models/
-│ └── product_model.dart
+│   └── product_model.dart
 │
 ├── screens/
-│ ├── home_screen.dart
-│ ├── product_detail_screen.dart
-│ ├── cart_screen.dart
-│ └── login_screen.dart
+│   ├── login_screen.dart
+│   ├── home_screen.dart
+│   ├── product_detail_screen.dart
+│   └── cart_screen.dart
 │
 ├── services/
-│ ├── api_service.dart
-│ └── local_storage_service.dart
+│   ├── api_service.dart
+│   └── local_storage_service.dart
 │
 └── main.dart
+```
 
 ## Flutter Version
 
@@ -77,18 +79,13 @@ flutter run
 
 ## Screenshots
 
-### Home Screen
+<p>
+  <img src="screenshots/login_screen.png" width="250"/>
+  <img src="screenshots/home_screen.png" width="250"/>
+  <img src="screenshots/product_detail_screen.png" width="250"/>
+</p>
 
-![Home Screen](screenshots/home_screen.png)
-
-### Product Detail Screen
-
-![Product Detail Screen](screenshots/product_detail_screen.png)
-
-### Cart Screen
-
-![Cart Screen](screenshots/cart_screen.png)
-
-### Empty Cart Screen
-
-![Empty Cart Screen](screenshots/empty_cart_screen.png)
+<p>
+  <img src="screenshots/cart_screen.png" width="250"/>
+  <img src="screenshots/empty_cart_screen.png" width="250"/>
+</p>
