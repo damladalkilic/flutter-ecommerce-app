@@ -9,7 +9,8 @@ A Flutter-based e-commerce application that allows users to browse products, vie
 - Product detail page
 - Add/remove products from cart
 - Local data storage
-- Navigation between screen
+- Navigation between screens
+- State management with setState
 - Responsive UI
 
 ## Technologies
